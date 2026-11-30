@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (68)
+## Current Job Listings (67)
 
-_Generated: 2026-11-28T14:40:43.460Z_
+_Generated: 2026-11-30T17:38:56.479Z_
 
 ### Mendix Developer (mid-senior)
 
@@ -54,14 +54,6 @@ _Generated: 2026-11-28T14:40:43.460Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Global Head of Design
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000162338226](https://jobs.smartrecruiters.com/Endava/744000162338226)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** business support, marketing
 - **Status:** scraped
 
 ### Network Security Engineer
