@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (67)
 
-_Generated: 2026-11-30T17:38:56.479Z_
+_Generated: 2026-12-02T00:37:05.443Z_
 
 ### Mendix Developer (mid-senior)
 
