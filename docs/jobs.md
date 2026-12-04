@@ -10,11 +10,139 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (67)
+## Current Job Listings (73)
 
-_Generated: 2026-12-03T05:47:55.747Z_
+_Generated: 2026-12-04T06:29:42.758Z_
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165061192](https://jobs.smartrecruiters.com/Endava/744000165061192)
+- **Work Mode:** hybrid
+- **Location:** Sibiu
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165061320](https://jobs.smartrecruiters.com/Endava/744000165061320)
+- **Work Mode:** hybrid
+- **Location:** Craiova
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165064180](https://jobs.smartrecruiters.com/Endava/744000165064180)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165064119](https://jobs.smartrecruiters.com/Endava/744000165064119)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165061021](https://jobs.smartrecruiters.com/Endava/744000165061021)
+- **Work Mode:** hybrid
+- **Location:** Suceava
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165063200](https://jobs.smartrecruiters.com/Endava/744000165063200)
+- **Work Mode:** hybrid
+- **Location:** Brașov
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165063259](https://jobs.smartrecruiters.com/Endava/744000165063259)
+- **Work Mode:** hybrid
+- **Location:** Iași
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165063089](https://jobs.smartrecruiters.com/Endava/744000165063089)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165055084](https://jobs.smartrecruiters.com/Endava/744000165055084)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior Data Scientist
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165051229](https://jobs.smartrecruiters.com/Endava/744000165051229)
+- **Work Mode:** hybrid
+- **Location:** Brașov
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior Data Scientist
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165050050](https://jobs.smartrecruiters.com/Endava/744000165050050)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior Data Scientist
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165049280](https://jobs.smartrecruiters.com/Endava/744000165049280)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior Data Scientist
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165048175](https://jobs.smartrecruiters.com/Endava/744000165048175)
+- **Work Mode:** hybrid
+- **Location:** Iași
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior Data Engineer with Python and Databricks 
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165025312](https://jobs.smartrecruiters.com/Endava/744000165025312)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** client delivery, product management
+- **Status:** scraped
+
+### Senior Data Scientist
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165023519](https://jobs.smartrecruiters.com/Endava/744000165023519)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** client delivery, engineering
+- **Status:** scraped
+
+### Senior AI Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165022475](https://jobs.smartrecruiters.com/Endava/744000165022475)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** client delivery, engineering
+- **Status:** scraped
 
 ### Senior Java Developer
 
@@ -141,78 +269,6 @@ _Generated: 2026-12-03T05:47:55.747Z_
 - **URL:** [https://jobs.smartrecruiters.com/Endava/744000160598479](https://jobs.smartrecruiters.com/Endava/744000160598479)
 - **Work Mode:** hybrid
 - **Location:** Bucharest
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Security Incident Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159863856](https://jobs.smartrecruiters.com/Endava/744000159863856)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** business support, information technology
-- **Status:** scraped
-
-### Security Incident Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159862230](https://jobs.smartrecruiters.com/Endava/744000159862230)
-- **Work Mode:** hybrid
-- **Location:** Iași
-- **Tags:** business support, information technology
-- **Status:** scraped
-
-### Security Incident Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159863869](https://jobs.smartrecruiters.com/Endava/744000159863869)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** business support, information technology
-- **Status:** scraped
-
-### Security Incident Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159863641](https://jobs.smartrecruiters.com/Endava/744000159863641)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** business support, information technology
-- **Status:** scraped
-
-### Senior Data Science/AI Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159834159](https://jobs.smartrecruiters.com/Endava/744000159834159)
-- **Work Mode:** on-site
-- **Location:** Timișoara
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Senior Data Science/AI Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159833830](https://jobs.smartrecruiters.com/Endava/744000159833830)
-- **Work Mode:** on-site
-- **Location:** Bucharest
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Senior Data Science/AI Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159833909](https://jobs.smartrecruiters.com/Endava/744000159833909)
-- **Work Mode:** on-site
-- **Location:** Brașov
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Senior Data Science/AI Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159832400](https://jobs.smartrecruiters.com/Endava/744000159832400)
-- **Work Mode:** on-site
-- **Location:** Iași
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Senior Data Science/AI Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000159833659](https://jobs.smartrecruiters.com/Endava/744000159833659)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
 - **Tags:** client delivery, engineering
 - **Status:** scraped
 
@@ -371,14 +427,6 @@ _Generated: 2026-12-03T05:47:55.747Z_
 ### Senior (Power)BI Dev
 
 - **URL:** [https://jobs.smartrecruiters.com/Endava/744000141215451](https://jobs.smartrecruiters.com/Endava/744000141215451)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Python Development Consultant
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000135015569](https://jobs.smartrecruiters.com/Endava/744000135015569)
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** client delivery, engineering
