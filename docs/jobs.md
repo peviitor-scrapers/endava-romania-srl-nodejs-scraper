@@ -10,11 +10,19 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
-## Current Job Listings (73)
+## Current Job Listings (74)
 
-_Generated: 2026-12-04T06:29:42.758Z_
+_Generated: 2026-12-05T14:50:14.287Z_
+
+### Senior Java Developer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165195479](https://jobs.smartrecruiters.com/Endava/744000165195479)
+- **Work Mode:** hybrid
+- **Location:** Iași
+- **Tags:** client delivery, engineering
+- **Status:** scraped
 
 ### Senior AI Engineer
 
