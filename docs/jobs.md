@@ -10,11 +10,19 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
 ## Current Job Listings (75)
 
-_Generated: 2026-12-07T17:45:37.333Z_
+_Generated: 2026-12-08T17:21:43.387Z_
+
+### Network Security Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000165926249](https://jobs.smartrecruiters.com/Endava/744000165926249)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** client delivery, customer service
+- **Status:** scraped
 
 ### Senior Python Developer
 
@@ -206,14 +214,6 @@ _Generated: 2026-12-07T17:45:37.333Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Network Security Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000162039969](https://jobs.smartrecruiters.com/Endava/744000162039969)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** client delivery, customer service
 - **Status:** scraped
 
 ### Transfer Pricing Tax Specialist
