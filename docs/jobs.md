@@ -10,11 +10,19 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (75)
+## Current Job Listings (76)
 
-_Generated: 2026-12-08T17:21:43.387Z_
+_Generated: 2026-12-09T19:33:53.937Z_
+
+### Finance Trainee
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000166226475](https://jobs.smartrecruiters.com/Endava/744000166226475)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** business support, administrative
+- **Status:** scraped
 
 ### Network Security Engineer
 
