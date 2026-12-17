@@ -7,14 +7,14 @@
 | CIF | 9533457 |
 | Brand | ENDAVA |
 | Status | activ |
-| Location | București |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (76)
+## Current Job Listings (74)
 
-_Generated: 2026-12-16T16:25:53.743Z_
+_Generated: 2026-12-17T12:00:23.493Z_
 
 ### Finance Trainee
 
@@ -222,22 +222,6 @@ _Generated: 2026-12-16T16:25:53.743Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** client delivery, engineering
-- **Status:** scraped
-
-### Transfer Pricing Tax Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000161833219](https://jobs.smartrecruiters.com/Endava/744000161833219)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** business support, finance
-- **Status:** scraped
-
-### Transfer Pricing Tax Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000161828572](https://jobs.smartrecruiters.com/Endava/744000161828572)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** business support, finance
 - **Status:** scraped
 
 ### Senior Data Engineer (Snowflake & AWS)
