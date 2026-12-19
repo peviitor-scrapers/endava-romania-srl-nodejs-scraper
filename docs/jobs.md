@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (74)
+## Current Job Listings (73)
 
-_Generated: 2026-12-18T11:43:03.332Z_
+_Generated: 2026-12-19T11:10:46.458Z_
 
 ### Finance Trainee
 
@@ -286,14 +286,6 @@ _Generated: 2026-12-18T11:43:03.332Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** client delivery, analyst
-- **Status:** scraped
-
-### Regional Microsoft Partner Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Endava/744000156356594](https://jobs.smartrecruiters.com/Endava/744000156356594)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** business support, sales
 - **Status:** scraped
 
 ### Senior Developer (Python)
