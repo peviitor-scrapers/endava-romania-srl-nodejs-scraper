@@ -7,14 +7,22 @@
 | CIF | 9533457 |
 | Brand | ENDAVA |
 | Status | activ |
-| Location | București |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (73)
+## Current Job Listings (74)
 
-_Generated: 2026-12-22T13:06:19.691Z_
+_Generated: 2026-12-23T12:49:32.954Z_
+
+### Cyber Security Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/Endava/744000168538775](https://jobs.smartrecruiters.com/Endava/744000168538775)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** client delivery, information technology
+- **Status:** scraped
 
 ### Finance Trainee
 
