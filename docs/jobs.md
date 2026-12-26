@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-25 |
+| Last Scraped | 2026-12-26 |
 
 ## Current Job Listings (74)
 
-_Generated: 2026-12-25T12:46:03.056Z_
+_Generated: 2026-12-26T12:02:47.212Z_
 
 ### Cyber Security Engineer
 
