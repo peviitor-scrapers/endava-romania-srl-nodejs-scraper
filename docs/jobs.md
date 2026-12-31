@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.9 |
 | Website | [https://www.endava.com](https://www.endava.com) |
 | Careers | [https://www.endava.com/careers/jobs](https://www.endava.com/careers/jobs) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (74)
 
-_Generated: 2026-12-30T13:18:13.354Z_
+_Generated: 2026-12-31T13:36:52.189Z_
 
 ### Cyber Security Engineer
 
